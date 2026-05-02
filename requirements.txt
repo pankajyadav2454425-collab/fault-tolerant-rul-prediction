@@ -1,0 +1,50 @@
+# ============================================================
+# Fault-Tolerant Tool Wear Monitoring & RUL Prediction
+# Python Dependencies
+# ============================================================
+
+# --- Core Scientific Computing ---
+numpy>=1.23.0
+pandas>=1.5.0
+scipy>=1.9.0
+
+# --- Machine Learning ---
+scikit-learn>=1.1.0
+xgboost>=1.7.0          # Gradient Boosting baseline
+lightgbm>=3.3.0         # Alternative GBM
+
+# --- Deep Learning ---
+torch>=1.13.0
+torchvision>=0.14.0
+
+# --- HMM Baseline (Kumar 2019 reproduction) ---
+hmmlearn>=0.2.7
+pomegranate>=0.14.0     # Alternative HMM library
+
+# --- Data Loading ---
+mat73>=0.60             # Load modern .mat (v7.3) files
+scipy>=1.9.0            # Load classic .mat files (scipy.io.loadmat)
+h5py>=3.7.0             # HDF5 / mat v7.3 support
+
+# --- Visualization ---
+matplotlib>=3.6.0
+seaborn>=0.12.0
+plotly>=5.11.0          # Interactive plots (optional)
+
+# --- Experiment Tracking ---
+tqdm>=4.64.0            # Progress bars
+joblib>=1.2.0           # Parallel CV, model saving
+
+# --- Notebooks ---
+jupyter>=1.0.0
+ipykernel>=6.17.0
+ipywidgets>=8.0.0
+
+# --- Utilities ---
+pyyaml>=6.0             # Config files
+click>=8.1.0            # CLI interface
+python-dotenv>=0.21.0
+
+# --- Testing ---
+pytest>=7.2.0
+pytest-cov>=4.0.0

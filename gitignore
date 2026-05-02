@@ -1,0 +1,122 @@
+# ============================================================
+# .gitignore — Fault-Tolerant RUL Prediction Project
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+*.whl
+
+# --- Virtual Environments ---
+venv/
+env/
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# --- Data Files (large binaries — use Git LFS or external storage) ---
+data/raw/*.mat
+data/raw/*.csv
+data/processed/*.npy
+data/processed/*.pkl
+data/processed/*.hdf5
+*.mat
+*.h5
+*.hdf5
+
+# --- Model Weights ---
+outputs/models/*.pt
+outputs/models/*.pth
+outputs/models/*.pkl
+outputs/models/*.joblib
+
+# --- Results & Outputs (keep structure, ignore large files) ---
+outputs/results/*.csv
+!outputs/results/.gitkeep
+outputs/plots/*.png
+outputs/plots/*.pdf
+!outputs/plots/.gitkeep
+
+# --- OS Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# --- IDE / Editor ---
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# --- Environment Variables ---
+.env
+.env.local
+*.env
+
+# --- Logs ---
+*.log
+logs/
+runs/
+
+# --- PyTorch Lightning / Weights & Biases ---
+lightning_logs/
+wandb/
+
+# --- Coverage / Testing ---
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# --- Distribution / Packaging ---
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+
+# --- Temporary Files ---
+*.tmp
+*.bak
+*.swp
+temp/
+tmp/
+
+# --- Large Report PDFs (optional — add if too large for GitHub) ---
+# reports/*.pdf

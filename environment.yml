@@ -1,0 +1,31 @@
+name: rul-prediction
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.9
+  - numpy>=1.23
+  - pandas>=1.5
+  - scipy>=1.9
+  - scikit-learn>=1.1
+  - matplotlib>=3.6
+  - seaborn>=0.12
+  - jupyter
+  - ipykernel
+  - tqdm
+  - pyyaml
+  - h5py
+  - joblib
+  # PyTorch (CPU) — change to pytorch-cuda=11.8 for GPU
+  - pytorch>=1.13
+  - cpuonly
+  - pip:
+    - mat73>=0.60
+    - hmmlearn>=0.2.7
+    - xgboost>=1.7.0
+    - lightgbm>=3.3.0
+    - plotly>=5.11.0
+    - click>=8.1.0
+    - pytest>=7.2.0
